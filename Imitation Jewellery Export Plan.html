@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imitation Jewellery Export Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: a confident B2B trade-desk tool: clear, numeric, calm.
+   IDEA: an airline flight-ops board for one export route, India to the chosen market.
+   PICTURE: a great-circle route arc from Jaipur to the market over a dark sky panel, with the live plan beside it.
+   COLOUR and TYPE: deep jet-stream blue ground, sky cyan support, coral accent for the chosen market and losses; Sora + Inter.
+   LAYOUT: sticky flight board (nav + six live tiles), hero route, then six numbered legs of the journey. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f9,#0b1220);--card:light-dark(#fff,#121c2e);--ink:light-dark(#0f1a2b,#e6ecf5);--mut:light-dark(#566477,#9aa8bd);--line:light-dark(#dbe2ec,#24324a);--jet:#0e2747;--sky:#1fa6d6;--cor:#ff6a4d;--ok:#1d9a6c;--soft:light-dark(#e8f4fa,#14273d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:190px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+.w{max-width:1240px;margin:auto;padding:0 max(3vw,14px)}
+.tag{display:inline-block;font:600 11px Inter;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.td{background:#d7eefa;color:#0b5577}.ta{background:#ffe3dc;color:#a3321c}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hd{position:sticky;top:0;z-index:30;background:var(--jet);color:#fff;box-shadow:0 6px 20px rgba(5,15,35,.25)}
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;flex-wrap:wrap}
+.brand b{font:700 17px Sora}.brand span{display:block;font-size:12px;color:#a9c4de}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{text-decoration:none;color:#d6e6f5;font-size:13px;font-weight:600;padding:6px 11px;border-radius:99px;border:1px solid rgba(255,255,255,.25)}nav a b{color:var(--sky);margin-right:5px}nav a.on{background:var(--sky);color:var(--jet);border-color:var(--sky)}nav a.on b{color:var(--jet)}
+.hd select,.hd button{font:600 14px Inter;border-radius:8px;border:0;padding:8px 10px;min-height:40px;background:#fff;color:var(--jet);cursor:pointer}
+.sum{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:0 0 12px}
+.sum div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:7px 11px}
+.sum small{display:block;font-size:11.5px;color:#a9c4de}.sum b{font:700 clamp(15px,1.6vw,19px) Sora;white-space:nowrap}.sum .neg b{color:#ff9b86}
+@media(max-width:820px){.sum{grid-template-columns:repeat(3,minmax(0,1fr))}html{scroll-padding-top:300px}}
+</style>
+<header class="hd"><div class="w">
+<div class="top"><div class="brand"><b>Imitation Jewellery Export Plan · HS 711719</b><span>Trade Analytics: Export Business Model · Yogeshwari Jain (dm273098)</span></div>
+<nav id="nav"></nav>
+<span><label class="note" for="mk" style="color:#a9c4de">Market </label><select id="mk"></select> <button id="rall">Reset all</button></span></div>
+<div class="sum" id="sum" aria-live="polite"></div></div></header>
+
+<style>
+.hero{background:linear-gradient(160deg,#0e2747 0%,#123a63 60%,#16507f 100%);color:#fff}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding:34px 0}
+.hero h1{font-size:clamp(30px,4vw,46px)}.hero p{color:#cfe0f0;max-width:60ch}
+.route{width:100%;height:auto;display:block}
+@media(max-width:760px){.hg{grid-template-columns:1fr}}
+</style>
+<section class="hero"><div class="w hg">
+<div><h1>Hand-finished Indian fashion jewellery, routed to the market that pays for design</h1>
+<p>Change any weight, volume, price, cost or shock below. Market ranking, volume, profit, break-even and the stress test recalculate live, and the flight board above tracks the plan.</p>
+<p class="note" style="color:#a9c4de">Trade data: ITC Trade Map 2025 and MacMap 2026, HS 711719. Business inputs are assumptions set for this assignment.</p></div>
+<svg class="route" viewBox="0 0 560 300" role="img" aria-label="Export route from Jaipur to the selected market">
+<defs><radialGradient id="gl" cx="50%" cy="65%" r="60%"><stop offset="0" stop-color="#2b78b0"/><stop offset="1" stop-color="#0e2747"/></radialGradient></defs>
+<ellipse cx="280" cy="300" rx="300" ry="190" fill="url(#gl)" opacity=".9"/>
+<g stroke="#5fa8d8" stroke-opacity=".25" fill="none"><ellipse cx="280" cy="300" rx="300" ry="120"/><ellipse cx="280" cy="300" rx="300" ry="60"/><path d="M280 110V300M140 125Q200 210 210 300M420 125Q360 210 350 300"/></g>
+<path id="arc" d="M430 230 Q300 20 120 175" fill="none" stroke="#ff6a4d" stroke-width="3" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.4s" repeatCount="indefinite"/></path>
+<circle cx="430" cy="230" r="8" fill="#1fa6d6"/><circle cx="430" cy="230" r="15" fill="none" stroke="#1fa6d6" stroke-opacity=".5"/>
+<circle cx="120" cy="175" r="8" fill="#ff6a4d"/><circle cx="120" cy="175" r="15" fill="none" stroke="#ff6a4d" stroke-opacity=".5"/>
+<g fill="#fff"><path transform="translate(262 95) rotate(-12)" d="M-22 0 L10 -3 L18 -14 L23 -14 L18 -3 L26 -2 Q30 0 26 2 L18 3 L23 14 L18 14 L10 3 L-22 0 Z M-22 0 L-28 -7 L-24 -7 L-16 -1 Z M-22 0 L-28 7 L-24 7 L-16 1Z"/></g>
+<text x="430" y="262" fill="#cfe0f0" font-family="Inter" font-size="14" text-anchor="middle">Jaipur / Delhi</text>
+<text id="dest" x="120" y="207" fill="#fff" font-family="Sora" font-weight="700" font-size="17" text-anchor="middle">London</text>
+<text id="destm" x="120" y="226" fill="#cfe0f0" font-family="Inter" font-size="12.5" text-anchor="middle"></text>
+</svg></div></section>
+
+<style>
+section.st{padding:34px 0 8px}.st h2{font-size:clamp(24px,2.6vw,32px);display:flex;align-items:center;gap:12px}
+.st h2 i{font-style:normal;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--jet);color:#fff;font-size:16px;flex:none}
+.lead{color:var(--mut);margin:6px 0 16px}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 2px 12px rgba(14,39,71,.06)}
+.c h3{font-size:15.5px;margin-bottom:8px;color:light-dark(var(--jet),#bfe3f5)}
+.k{font:700 clamp(22px,2.3vw,28px) Sora;color:light-dark(var(--jet),#fff);white-space:nowrap}.k.neg{color:var(--cor)}.c small{color:var(--mut);font-size:13px;display:block}
+.ban{background:var(--jet);color:#fff;border-radius:12px;padding:11px 15px;margin:12px 0;font-weight:500}.ban b{color:#7fd3f3}.ban.bad b{color:#ff9b86}
+.bar{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:13.5px}.bar>span:first-child{width:110px;flex:none}.bar .t{flex:1;background:var(--soft);border-radius:7px;height:14px}.bar i{display:block;height:14px;border-radius:7px;background:var(--sky);transition:width .35s}.bar em{font-style:normal;font-weight:700;min-width:58px;text-align:right;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14px}th{background:var(--jet);color:#fff;padding:7px 9px;text-align:right;font-weight:600}td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}tr.best td{background:light-dark(#ffece7,#3a2220);font-weight:700}.scroll{overflow-x:auto}.wrap td{white-space:normal}
+.ctl{margin:10px 0}.ctl label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.ctl input[type=number]{width:104px;font:16px Inter;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--bg);color:var(--ink);text-align:right}
+input[type=range]{width:100%;accent-color:var(--sky);height:28px}
+button.b{font:600 14px Inter;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}button.b:hover,button.b.on{background:var(--jet);color:#fff;border-color:var(--jet)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
+.pr{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}label.ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:7px 0}label.ck input{width:18px;height:18px;margin-top:2px;flex:none}
+.fig{position:relative;min-height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+<main class="w">
+
+<section class="st" id="s1"><h2><i>1</i>Product and HS code</h2><p class="lead">What exactly are we exporting?</p>
+<div class="g">
+<div class="c"><h3>Classification <span class="tag td">Trade data</span></h3><p><b>HS 711719</b>: imitation jewellery of base metal, whether or not plated with precious metal (excluding cuff links and studs). Chapter 71, heading 7117.</p><p class="note">The 6 digits match in every country; national lines differ. UK and France: 7117190010 (hand-made, without glass parts). UAE and Nigeria: 7117190000. USA: 7117.19.90 (other).</p></div>
+<div class="c"><h3>What we make</h3><p>Hand-finished brass, copper and alloy fashion jewellery: earrings, necklace sets and bangles, plated in gold or silver tone and sold to UK fashion retailers, wholesalers and online sellers.</p><p class="note">Clusters: Jaipur, Moradabad, Delhi. Sister code 711790 covers non-metal imitation jewellery.</p></div>
+<div class="c"><h3>India's opportunity</h3><p>India ranks <b>#19</b> with 0.51% of world exports, and its exports have fallen from $83M (2016) to $33M (2025). Its foothold is in design-led lines, though: in the UK, India already sells at 0.96× the market's average price.</p></div>
+</div></section>
+
+<section class="st" id="s2"><h2><i>2</i>India's export advantage</h2><p class="lead">Does India have an edge? <span class="tag td">Trade data · ITC Trade Map 2025</span></p>
+<div class="g" id="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))"></div>
+<div class="ban"><b>So what:</b> India has no country-level edge (RCA 0.29) and sells mostly low-value bulk lines. So it competes on design and craft at a mid-range price, not on cost against China.</div>
+<div class="g">
+<div class="c"><h3>India's 711719 exports, 2016-2025 ($M)</h3><div class="fig" id="tr"><svg id="trs" role="img" aria-label="India exports trend"></svg></div></div>
+<div class="c"><h3>Unit value, $ per kg</h3><div id="uvb"></div><p class="note">The world average is the import side: a weighted average across all importers reporting quantity in tons (96% of world value).</p></div>
+<div class="c"><h3>Top 3 rivals by export similarity (ESI)</h3><div id="riv"></div><p class="note">ESI = Σ min(India's share, rival's share) of exports to the 5 shortlisted markets (importer-reported; partial). China (ESI 90, 41% of world exports, $64/kg in the UK) is shown for reference as the volume price-setter.</p></div>
+</div></section>
+
+<section class="st" id="s3"><h2><i>3</i>Market selection</h2><p class="lead">Set the weights. Scores, ranks and the preferred market update live, and weights are normalised to 100%.</p>
+<details class="note"><summary style="cursor:pointer;font-weight:600;color:var(--sky)">How the scorecard works</summary><p>Each criterion is min-max scaled 0-100 across the 5 markets: import value, 5-year growth (Trade Map's annual growth rate 2021-25), unit value ($/kg), India's share of the market (importer-reported), and access (1 − India's duty ÷ 20%). Score = Σ weight × scaled value ÷ Σ weights. Nigeria's import data is probably under-reported: India reports $2.9M of exports to Nigeria against Nigeria's $0.4M of total imports. Tick the sensitivity box to use India-reported shares instead.</p></details>
+<div class="g">
+<div class="c"><h3>Weights <span class="tag ta">Your choice</span></h3><div class="pr" id="pre"></div><div id="wc"></div>
+<label class="ck"><input type="checkbox" id="rep"> Sensitivity: use India-reported shares (mirror data)</label><button class="b" id="r3">Reset weights</button></div>
+<div class="c"><h3>Live ranking</h3><div id="rk"></div><div class="ban" id="win"></div></div>
+</div>
+<div class="c scroll" style="margin-top:14px"><h3>Scorecard: raw data (Trade Map / MacMap) and scaled scores 0-100</h3><table id="tbl"></table></div>
+</section>
+
+<section class="st" id="s4"><h2><i>4</i>Production and volume</h2><p class="lead">How much can we ship, and is it realistic? <span class="tag ta">Assumptions</span></p>
+<div class="g">
+<div class="c"><h3>Bottom-up inputs</h3><div id="c4"></div><label class="ck"><input type="checkbox" id="cv"> Cap year-1 sales at the selected market's top-down ceiling</label><button class="b" id="r4">Reset volume</button></div>
+<div class="c" id="o4"></div>
+</div></section>
+
+<section class="st" id="s5"><h2><i>5</i>Money and risk</h2><p class="lead">Profit, break-even and stress tests. <span class="tag ta">Assumptions</span></p>
+<div class="g">
+<div class="c"><h3>Price and costs (USD per piece)</h3><div id="c5"></div>
+<label class="ck"><input type="checkbox" id="rp"> Scale the price to the selected market (UK $3.00 × market's average $/kg ÷ UK's $97.2/kg, from Trade Map)</label><label class="ck"><input type="checkbox" id="ic"> Itemise the unit cost (illustrative split of the $2.00)</label><div id="cc"></div><button class="b" id="r5">Reset money</button></div>
+<div class="c" id="o5"></div>
+</div>
+<div class="g" style="margin-top:14px">
+<div class="c"><h3>Stress-test shocks</h3><div id="c6"></div><label class="ck"><input type="checkbox" id="iv"> Include the volume shock in the combined worst case</label></div>
+<div class="c scroll"><h3>Stress test: profit = volume × (price − cost) − fixed</h3><table id="stt"></table><div id="stb" style="margin-top:10px"></div></div>
+</div></section>
+
+<section class="st" id="s6"><h2><i>6</i>Market access</h2><p class="lead">Is the door open, and what do we do? <span class="tag td">MacMap 2026</span></p>
+<div class="c scroll"><h3>Tariffs, remedies and NTMs for India across the shortlist</h3><table class="wrap" id="acc"></table>
+<p class="note"><b>Classification caveats.</b> <b>France (EU) and UK:</b> MacMap was run on national line 7117190010 (hand-made, without glass parts). Pieces with glass parts or machine-made pieces fall under sibling lines, which can carry a different rate, so confirm the line with the buyer's customs broker. <b>USA:</b> MacMap returned 71171905 (toy-jewellery chain ≤ 8¢ a piece, 0%), which is not our product; the matching US line is HTS 7117.19.90 (other) at 11% MFN, from the US tariff schedule, not MacMap. The Section 301 measure MacMap lists for the US needs checking for which origins it covers. <b>UK NTMs:</b> MacMap shows no data, so the EU/France list is used as a proxy (the UK kept REACH as UK REACH).</p></div>
+<div class="g" style="margin-top:14px">
+<div class="c scroll"><h3>UK: India vs rivals (line 7117190010)</h3><table><tr><th>Exporter</th><th>MFN</th><th>Applied</th><th>Remedies</th></tr><tr class="best"><td>India</td><td>4%</td><td>4%</td><td>None</td></tr><tr><td>Viet Nam *</td><td>4%</td><td>0%</td><td>None</td></tr><tr><td>Thailand *</td><td>4%</td><td>4%</td><td>None</td></tr></table><p class="note">India: MacMap 2026. India pays parity with Thailand. India's duty would fall to 0% once the India–UK trade agreement (CETA) is in force. * Rival rates are assumptions, not yet pulled from MacMap: Viet Nam is assumed to get its UK FTA preference, and Thailand has no UK FTA.</p></div>
+<div class="c"><h3>3 NTMs that matter (UK / EU)</h3><ul><li><b>B220 restricted substances (TBT):</b> UK REACH limits on nickel release, lead and cadmium in jewellery.</li><li><b>B310 labelling (TBT):</b> origin, metal and plating claims, and consumer information.</li><li><b>B820/B830 testing and certification:</b> lab reports for each lot under product-safety rules.</li></ul><p class="note">EU/France list for this line (2026, 9 measures): B220, B310 ×2, B700, C100, E123, E320, E321, J100.</p></div>
+<div class="c"><h3>Logistics route <span class="tag ta">Assumption</span></h3><p><b>Samples and first orders:</b> Jaipur/Moradabad → Delhi (DEL) → London Heathrow by air, about a 10-hour flight. High value per kg ($93) carries the air cost.</p><p><b>Repeat volume:</b> LCL sea freight, Mundra/Nhava Sheva → Felixstowe or London Gateway, about 4-5 weeks, longer via the Cape if the Red Sea is closed. Freight quotes are still to be obtained.</p></div>
+<div class="c"><h3>Key risks and alternatives</h3><ul id="rsk"></ul><p><b>Plan B:</b> France, the #2 scorecard market and winner under size-heavy weights, with the same EU chemical rules. <b>Plan C:</b> UAE, where India pays 0% (against 5% MFN) under CEPA.</p></div>
+<div class="c"><h3>Readiness checklist</h3><div id="ck"></div><div class="k" id="rd"></div></div>
+</div></section>
+</main>
+
+<style>footer{padding:28px 0 44px;color:var(--mut);font-size:13px}</style>
+<footer class="w"><span class="tag td">Trade data</span> ITC Trade Map 2025 (HS 711719 and all products) and ITC MacMap 2026; US tariff from the US Harmonized Tariff Schedule. Exports are derived as import value + trade balance. <span class="tag ta">Assumptions</span> Capacity, prices, costs, shocks, logistics and rival UK tariffs are business inputs set for this assignment, to be replaced with quotes. This is a classroom tool: verify rates in MacMap before quoting a buyer.</footer>
+
+<script>
+{
+const M=[
+ {n:'UK',city:'London',imp:257516,g:7,uv:97.21,ind:7520,rep:3287,duty:4,mfn:'4%',pref:'none shown',line:'7117190010',rem:'None',ntm:'No data (EU proxy: 9)'},
+ {n:'France',city:'Paris',imp:469279,g:2,uv:114.10,ind:6609,rep:2223,duty:4,mfn:'4%',pref:'none shown',line:'7117190010',rem:'None',ntm:'9 (2026): B220, B310 ×2, B700, C100, E123, E320, E321, J100'},
+ {n:'USA',city:'New York',imp:548029,g:-5,uv:46.01,ind:10142,rep:5166,duty:11,mfn:'11% (HTS 7117.19.90)',pref:'none',line:'7117.19.90',rem:'Section 301 measure listed (from 24/07/26)',ntm:'6 (2018): B310 FTC Jewelry Guides; A510, A530 ×3, E320 (all goods)'},
+ {n:'UAE',city:'Dubai',imp:100064,g:-4,uv:32.05,ind:2076,rep:2076,duty:0,mfn:'5%',pref:'0% (CEPA)',line:'7117190000',rem:'None',ntm:'9 (2020, all goods): B310, B700, B820, B830, B840, C900, E320 ×2, E329'},
+ {n:'Nigeria',city:'Lagos',imp:434,g:-7,uv:1.57,ind:4,rep:2944,duty:20,mfn:'20%',pref:'none',line:'7117190000',rem:'None',ntm:'1 (2013): C100 SONCAP pre-shipment inspection'}];
+const IND=[83417,86225,76560,68550,55866,49327,43869,33749,32278,33254],YR=[2016,2017,2018,2019,2020,2021,2022,2023,2024,2025];
+const RIV=[['Thailand',87,227.8,2.64,527],['Viet Nam',85,105.9,0.88,340],['Italy',76,454.1,2.44,294]];
+const WL={size:'Import value',growth:'5-year growth',price:'Unit value',share:"India's share",access:'Access (duty)'};
+const W0={size:20,growth:20,price:20,share:20,access:20};
+const PRE={'Balanced (deck)':W0,'Growth-focused':{size:15,growth:40,price:15,share:15,access:15},'Market-size-focused':{size:40,growth:15,price:15,share:15,access:15},'Premium-price':{size:15,growth:15,price:40,share:15,access:15},'Risk-focused':{size:15,growth:15,price:15,share:15,access:40}};
+const D0={market:'AUTO',w:{...W0},rep:false,cap:4000,weeks:48,util:100,tgt:0.25,gr:30,capv:true,reprice:true,price:3,vc:2,fixed:90000,items:false,comp:{metal:0.8,plate:0.35,lab:0.45,pack:0.2,frt:0.2},sp:15,sv:25,sc:10,iv:true,ck:[]};
+const CTL={cap:['Capacity (pieces / week)',500,12000,100],weeks:['Supply weeks per year',4,52,1],util:['Capacity utilisation (%)',10,100,1],tgt:['Target share of market imports (%)',0.05,2,0.05],gr:['Average piece weight (g)',10,80,1],price:['Selling price, FOB ($ / piece)',1,8,0.05],vc:['Variable cost ($ / piece)',0.5,6,0.05],fixed:['Annual fixed costs ($)',0,300000,1000],sp:['Price shock (%)',0,40,1],sv:['Volume shock (%)',0,60,1],sc:['Cost shock (%)',0,40,1]};
+const CMP={metal:'Base metal and findings',plate:'Plating',lab:'Artisan labour',pack:'Cards and packing',frt:'Inland freight and documents'};
+const $=id=>document.getElementById(id),fmt=(n,d=0)=>isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}):'n/a';
+const usd=(n,d=0)=>(n<0?'−$':'$')+fmt(Math.abs(n),d),kk=n=>(n<0?'−$':'$')+fmt(Math.abs(n)/1e3,1)+'k';
+let S=JSON.parse(JSON.stringify(D0)),syncs=[];
+function norm(a){const mn=Math.min(...a),mx=Math.max(...a);return a.map(x=>mx==mn?0:(x-mn)/(mx-mn))}
+function score(){const tw=Object.values(S.w).reduce((a,b)=>a+b,0)||1;const sh=M.map(m=>(S.rep?m.rep:m.ind)/m.imp);
+ const n={size:norm(M.map(m=>m.imp)),growth:norm(M.map(m=>m.g)),price:norm(M.map(m=>m.uv)),share:norm(sh),access:M.map(m=>1-m.duty/20)};
+ return M.map((m,i)=>({m,sh:sh[i],n:Object.fromEntries(Object.keys(n).map(k=>[k,n[k][i]])),t:100*Object.keys(n).reduce((a,k)=>a+S.w[k]*n[k][i],0)/tw}))}
+function fin(v,p,c,f){const u=p-c,rev=v*p,con=v*u,pr=con-f;return{v,p,c,rev,con,pr,mg:rev?pr/rev:0,be:u>0?f/u:Infinity}}
+function ctl(host,def,get,set){const[l,mn,mx,st]=def,d=document.createElement('div');d.className='ctl';const id='i'+Math.random().toString(36).slice(2,8);
+ d.innerHTML=`<label for="${id}">${l}<input id="${id}" type=number min=${mn} max=${mx} step=${st}></label><input type=range min=${mn} max=${mx} step=${st} aria-label="${l}">`;
+ const[nb,r]=d.querySelectorAll('input');const up=v=>{v=parseFloat(v);if(isNaN(v))return;set(v);r.value=v;calc()};
+ r.oninput=()=>{nb.value=r.value;up(r.value)};nb.oninput=()=>up(nb.value);d.sync=()=>{nb.value=r.value=get()};$(host).appendChild(d);syncs.push(d)}
+['cap','weeks','util','tgt','gr'].forEach(k=>ctl('c4',CTL[k],()=>S[k],v=>S[k]=v));
+['price','vc','fixed'].forEach(k=>ctl('c5',CTL[k],()=>S[k],v=>S[k]=v));
+['sp','sv','sc'].forEach(k=>ctl('c6',CTL[k],()=>S[k],v=>S[k]=v));
+Object.keys(CMP).forEach(k=>ctl('cc',[CMP[k]+' ($)',0,3,0.05],()=>S.comp[k],v=>S.comp[k]=v));
+Object.keys(WL).forEach(k=>ctl('wc',[WL[k]+' weight',0,100,1],()=>S.w[k],v=>S.w[k]=v));
+$('pre').innerHTML=Object.keys(PRE).map(p=>`<button class="b" data-p="${p}">${p}</button>`).join('');
+$('pre').onclick=e=>{const p=e.target.dataset.p;if(p){S.w={...PRE[p]};syncAll()}};
+$('nav').innerHTML=['Product','India\'s edge','Market','Volume','Money & risk','Access'].map((t,i)=>`<a href="#s${i+1}"><b>${i+1}</b>${t}</a>`).join('');
+$('mk').innerHTML='<option value="AUTO">Scorecard winner</option>'+M.map(m=>`<option>${m.n}</option>`).join('');$('mk').onchange=e=>{S.market=e.target.value;calc()};
+const CK=['Nickel, lead and cadmium lab tests passed (UK REACH)','Labelling: origin, metal and plating claims','UK buyer or importer of record and payment terms agreed','Certificate of origin ready (for CETA preference once in force)','Air and sea freight quotes confirmed','Design samples approved by the buyer'];
+$('ck').innerHTML=CK.map((t,i)=>`<label class="ck"><input type=checkbox data-i=${i}> ${t}</label>`).join('');
+$('ck').onchange=e=>{const i=+e.target.dataset.i;S.ck=S.ck.filter(x=>x!=i);if(e.target.checked)S.ck.push(i);calc()};
+[['rep','rep'],['rp','reprice'],['cv','capv'],['ic','items'],['iv','iv']].forEach(([id,k])=>$(id).onchange=e=>{S[k]=e.target.checked;calc()});
+function syncAll(){syncs.forEach(s=>s.sync());$('mk').value=S.market;$('rep').checked=S.rep;$('rp').checked=S.reprice;$('cv').checked=S.capv;$('ic').checked=S.items;$('iv').checked=S.iv;document.querySelectorAll('#ck input').forEach((c,i)=>c.checked=S.ck.includes(i));calc()}
+const reset=ks=>()=>{ks.forEach(k=>S[k]=JSON.parse(JSON.stringify(D0[k])));syncAll()};
+$('r3').onclick=reset(['w','rep']);$('r4').onclick=reset(['cap','weeks','util','tgt','gr','capv']);$('r5').onclick=reset(['price','vc','fixed','reprice','items','comp','sp','sv','sc','iv']);$('rall').onclick=()=>{S=JSON.parse(JSON.stringify(D0));syncAll()};
+// static: step 2
+$('cards').innerHTML=[['$33.3M','India exports, 2025 (33,254 kUSD)'],['0.51%','Share of world exports ($6.51bn)'],['#19','World rank, after China, France, Italy'],['0.29','RCA (below 1 = no comparative advantage)'],['$10.3/kg','India unit value vs world $34.4/kg (0.30×)']].map(a=>`<div class="c"><div class="k${a[0]=='0.29'?' neg':''}">${a[0]}</div><small>${a[1]}</small></div>`).join('');
+const bars=(h,rows,mx,f)=>$(h).innerHTML=rows.map(r=>`<div class="bar"><span>${r[0]}</span><span class="t"><i style="width:${Math.max(0,r[1])/mx*100}%;${r[2]||''}"></i></span><em>${f(r[1])}</em></div>`).join('');
+bars('uvb',[['India (all)',10.3,'background:var(--cor)'],['World avg.',34.4],['India in UK',92.8,'background:var(--cor)'],['UK avg.',97.2],['Italy in UK',293.6],['Thailand in UK',527.4]],527.4,v=>'$'+fmt(v,1));
+$('riv').innerHTML=RIV.map(r=>`<div class="bar"><span>${r[0]}</span><span class="t"><i style="width:${r[1]}%"></i></span><em>${r[1]}</em></div><p class="note" style="margin:0 0 6px">${r[0]}: $${r[2]}M exports · RCA ${r[3]} · $${r[4]}/kg in the UK</p>`).join('');
+const tr=$('trs');const drawTr=()=>{const W=tr.clientWidth,H=tr.clientHeight,p={l:34,r:12,t:16,b:26},mx=90,x=i=>p.l+i*(W-p.l-p.r)/9,y=v=>p.t+(1-v/1e3/mx)*(H-p.t-p.b);
+ const pts=IND.map((v,i)=>x(i)+','+y(v)).join(' ');let g=[0,30,60,90].map(t=>`<line x1="${p.l}" x2="${W-p.r}" y1="${y(t*1e3)}" y2="${y(t*1e3)}" stroke="currentColor" stroke-opacity=".12"/><text x="${p.l-6}" y="${y(t*1e3)+4}" font-size="11" text-anchor="end" fill="currentColor" opacity=".6">${t}</text>`).join('');
+ g+=YR.map((yr,i)=>(W<520&&i%3)?'':`<text x="${x(i)}" y="${H-6}" font-size="11" text-anchor="middle" fill="currentColor" opacity=".6">${W<520?"'"+String(yr).slice(2):yr}</text>`).join('');
+ tr.innerHTML=g+`<polygon points="${x(0)},${y(0)} ${pts} ${x(9)},${y(0)}" fill="#1fa6d6" opacity=".15"/><polyline points="${pts}" fill="none" stroke="#1fa6d6" stroke-width="2.5"/>`+IND.map((v,i)=>(i==0||i==9)?`<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="#ff6a4d"/><text x="${x(i)+(i?-6:6)}" y="${y(v)-9}" font-size="12" font-weight="700" text-anchor="${i?'end':'start'}" fill="currentColor">$${fmt(v/1e3,1)}M</text>`:'').join('')};
+const ro=new ResizeObserver(drawTr);ro.observe(tr);
+$('acc').innerHTML='<tr><th>Market</th><th>Line</th><th>MFN</th><th>India rate</th><th>Trade remedies</th><th>NTMs (data year)</th></tr>'+M.map(m=>`<tr data-m="${m.n}"><td>${m.n}</td><td>${m.line}</td><td>${m.mfn}</td><td>${m.duty}%${m.pref.startsWith('0')?' (CEPA)':''}</td><td>${m.rem}</td><td style="text-align:left">${m.ntm}</td></tr>`).join('');
+function calc(){
+ const sc=score(),ord=[...sc].sort((a,b)=>b.t-a.t),win=ord[0].m.n,mk=S.market=='AUTO'?win:S.market,m=M.find(x=>x.n==mk),tw=Object.values(S.w).reduce((a,b)=>a+b,0)||1;
+ $('rk').innerHTML=ord.map((o,i)=>`<div class="bar"><span>${i+1}. ${o.m.n}</span><span class="t"><i style="width:${o.t}%;${i?'':'background:var(--cor)'}"></i></span><em>${fmt(o.t,1)}</em></div>`).join('')+`<p class="note">Normalised weights: ${Object.keys(WL).map(k=>WL[k]+' '+fmt(S.w[k]/tw*100)+'%').join(' · ')}</p>`;
+ $('win').innerHTML=`Preferred market on these weights: <b>${win}</b> (${fmt(ord[0].t,1)}). Selected for the plan: <b>${mk}</b>.`;
+ $('tbl').innerHTML='<tr><th>Market</th><th>Imports $M</th><th>5Y growth</th><th>$/kg</th><th>India share</th><th>India duty</th><th>Size</th><th>Growth</th><th>Price</th><th>Share</th><th>Access</th><th>Score</th><th>Rank</th></tr>'+sc.map(o=>{const r=ord.indexOf(o)+1;return`<tr class="${r==1?'best':''}"><td>${o.m.n}</td><td>${fmt(o.m.imp/1e3,1)}</td><td>${o.m.g>0?'+':''}${o.m.g}%</td><td>${fmt(o.m.uv,1)}</td><td>${fmt(o.sh*100,2)}%</td><td>${o.m.duty}%</td>${Object.keys(WL).map(k=>`<td>${fmt(o.n[k]*100)}</td>`).join('')}<td>${fmt(o.t,1)}</td><td>${r}</td></tr>`}).join('');
+ // volume
+ const P=S.reprice?S.price*m.uv/M[0].uv:S.price;
+ const ann=S.cap*S.weeks,plan=ann*S.util/100,ceilV=m.imp*1e3*S.tgt/100,ceilP=ceilV/P,vol=(S.capv&&plan>ceilP)?ceilP:plan,ton=vol*S.gr/1e6;
+ $('o4').innerHTML=`<h3>Cross-check for ${mk}</h3><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><div><div class="k">${fmt(ann)}</div><small>Annual capacity (pieces)</small></div><div><div class="k">${fmt(vol)}</div><small>Year-1 sales volume (pieces) ≈ ${fmt(ton,1)} t</small></div><div><div class="k">${usd(ceilV/1e3)}k</div><small>Top-down: ${mk} imports $${fmt(m.imp/1e3,1)}M × ${fmt(S.tgt,2)}% <span class="tag td">Data</span></small></div><div><div class="k">${fmt(ceilP)}</div><small>Top-down ceiling in pieces at $${fmt(P,2)}</small></div></div>
+ <div class="ban${plan>ceilP?' bad':''}">${plan<=ceilP?'<b>Consistent:</b> the bottom-up plan sits below the top-down ceiling. ':(S.capv?'<b>Capped:</b> planned '+fmt(plan)+' pieces exceed the ceiling, so year-1 sales are limited to it. ':'<b>Above ceiling:</b> the plan is more than a realistic share supports. ')}Year-1 sales are ${fmt(vol*P/(m.imp*1e3)*100,2)}% of ${mk}'s imports and ${fmt(vol*P/(m.ind*1e3)*100,1)}% of India's current $${fmt(m.ind/1e3,2)}M there.</div>`;
+ // money
+ let vc=S.vc;if(S.items)vc=Object.values(S.comp).reduce((a,b)=>a+b,0);
+ $('cc').style.display=S.items?'block':'none';document.querySelectorAll('#c5 .ctl')[1].style.opacity=S.items?.4:1;
+ const f=fin(vol,P,vc,S.fixed),sv=S.sv/100,sp=S.sp/100,scc=S.sc/100;
+ const ST=[['Base case',fin(vol,P,vc,S.fixed)],[`Lower price (−${S.sp}%)`,fin(vol,P*(1-sp),vc,S.fixed)],[`Lower volume (−${S.sv}%)`,fin(vol*(1-sv),P,vc,S.fixed)],[`Higher costs (+${S.sc}%)`,fin(vol,P,vc*(1+scc),S.fixed)],['Combined worst case',fin(S.iv?vol*(1-sv):vol,P*(1-sp),vc*(1+scc),S.fixed)]],worst=ST[4][1];
+ $('o5').innerHTML=`<h3>Year-1 economics, ${mk}${S.items?' · unit cost '+usd(vc,2)+' from items':''}</h3><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"><div><div class="k">${kk(f.rev)}</div><small>Revenue</small></div><div><div class="k">${kk(f.con)}</div><small>Contribution</small></div><div><div class="k${f.pr<0?' neg':''}">${kk(f.pr)}</div><small>Profit after fixed costs</small></div><div><div class="k">${fmt(f.mg*100,1)}%</div><small>Profit margin</small></div><div><div class="k">${fmt(f.be)}</div><small>Break-even (pieces)${isFinite(f.be)?'':': price below cost'}</small></div><div><div class="k">${usd(P-vc,2)}</div><small>Unit margin / piece</small></div></div><div class="ban">Effective price in ${mk}: <b>${usd(P,2)}</b> a piece${S.reprice?' (scaled from $'+fmt(S.price,2)+' by market price level)':''}. Volume is ${S.capv&&plan>ceilP?'capped at the top-down ceiling':'the bottom-up plan'}.</div>
+ <div class="bar"><span>Break-even vs volume</span><span class="t"><i style="width:${Math.min(100,f.be/(vol||1)*100)}%;background:${f.be<vol?'var(--ok)':'var(--cor)'}"></i></span><em>${fmt(Math.min(999,f.be/(vol||1)*100))}%</em></div>
+ <p class="note">Price benchmark: ${mk}'s average import price is $${fmt(m.uv,1)}/kg <span class="tag td">Data</span>. At ${S.gr} g a piece, $${fmt(P,2)} is $${fmt(P/S.gr*1000,1)}/kg.</p>`;
+ $('stt').innerHTML='<tr><th>Scenario</th><th>Pieces</th><th>Price</th><th>Unit cost</th><th>Profit</th><th>Break-even</th></tr>'+ST.map((s,i)=>`<tr${i==4?' class="best"':''}><td>${s[0]}</td><td>${fmt(s[1].v)}</td><td>${usd(s[1].p,2)}</td><td>${usd(s[1].c,2)}</td><td style="color:${s[1].pr<0?'var(--cor)':'var(--ok)'};font-weight:700">${kk(s[1].pr)}</td><td>${fmt(s[1].be)}</td></tr>`).join('');
+ const mx=Math.max(...ST.map(s=>Math.abs(s[1].pr)))||1;$('stb').innerHTML=ST.map(s=>`<div class="bar"><span>${s[0].split(' (')[0]}</span><span class="t"><i style="width:${Math.abs(s[1].pr)/mx*100}%;background:${s[1].pr<0?'var(--cor)':'var(--sky)'}"></i></span><em>${kk(s[1].pr)}</em></div>`).join('');
+ $('rsk').innerHTML=`<li>Price war: Viet Nam is assumed to pay 0% and China sells at $64/kg in the UK. Worst-case profit is <b>${kk(worst.pr)}</b>.</li><li>A lot rejected on nickel or lead: test before shipping and use nickel-free alloys.</li><li>Red Sea or freight shock: use air in peak season and hold a sea buffer stock.</li><li>Concentration: ${mk} only, so keep France and the UAE ready.</li>`;
+ $('rd').innerHTML=`Ready: ${fmt(S.ck.length/CK.length*100)}%`;
+ document.querySelectorAll('#acc tr[data-m]').forEach(r=>r.classList.toggle('best',r.dataset.m==mk));
+ $('dest').textContent=m.city;$('destm').textContent=`${mk} · score ${fmt(sc.find(o=>o.m.n==mk).t,1)} · duty ${m.duty}%`;
+ const tiles=[['Export market',mk],['Year-1 volume',fmt(vol)+' pcs'],['Revenue',kk(f.rev)],['Profit',kk(f.pr),f.pr<0],['Break-even',isFinite(f.be)?fmt(f.be)+' pcs':'Not reached'],['Worst-case profit',kk(worst.pr),worst.pr<0]];
+ $('sum').innerHTML=tiles.map(t=>`<div class="${t[2]?'neg':''}"><small>${t[0]}</small><b>${t[1]}</b></div>`).join('');
+}
+const links=[...document.querySelectorAll('nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('section.st').forEach(s=>io.observe(s));
+syncAll();
+}
+</script></body></html>
